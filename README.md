@@ -1,35 +1,49 @@
-# Programlama I – Finale Hazırlık Dersi
+# Programlama I | Finale Hazırlık
 
 **Hazırlayan: Uveys Telli**
 
-Bu çalışma, Programlama I dersi final sınavına hazırlık kapsamında oluşturulan ders sunumlarını ve uygulamalı C++ örneklerini içermektedir. Öğrenciler, interaktif çalışma ortamı üzerinden herhangi bir program kurmadan kaynak kodlarını inceleyebilir, düzenleyebilir, derleyebilir ve çalıştırabilir.
+Programlama I dersi asistanlığı kapsamında hazırlanan bu çalışma, öğrencilerin teorik programlama bilgilerini uygulamalı C++ örnekleriyle pekiştirmelerini ve final sınavına sistematik bir şekilde hazırlanmalarını amaçlamaktadır.
 
-### Ders materyalleri
+---
 
-- [Ana Ders Sunumu](SUNUM-BAGLANTISI-ANA-DERS) *(Google Slides bağlantısını ekleyiniz)*
-- [Ek Sorular Sunumu](SUNUM-BAGLANTISI-EK-SORULAR) *(Google Slides bağlantısını ekleyiniz)*
+## İnteraktif C++ Çalışma Ortamı
 
-### İnteraktif çalışma ortamı
+[**Çalışma ortamını aç →**](https://uveystelli.github.io/Programlama-I-Final-Hazirlik/)
 
-Canlı web sitesi: `https://GITHUB-KULLANICI-ADI.github.io/Programlama-I-Final-Hazirlik/`
+Tarayıcı üzerinden kaynak kodlarını inceleyebilir, düzenleyebilir ve herhangi bir program kurmadan çalıştırabilirsiniz.
 
-> GitHub kullanıcı adınız ve sunum bağlantılarınız için `src/data/courseConfig.ts` dosyasını güncellemeniz yeterlidir.
+## Ders Materyalleri
 
-### Kullanım
+| Materyal | Bağlantı |
+| :--- | :--- |
+| Ana Ders Sunumu | [Sunumu görüntüle](https://docs.google.com/presentation/d/13f8oR3Nl1mEmrWtFCsuD5nmZzF86nY73/edit) |
+| Ek Sorular ve Sınav Hazırlığı | [Sunumu görüntüle](https://docs.google.com/presentation/d/1tOXE9pXBrMaymoMACKIGF15sVVWZ0sMH/edit) |
+| Ana Ders Uygulamaları | [26 C++ örneği](public/examples/ana-ders) |
+| Ek Soru Çözümleri | [9 C++ örneği](public/examples/ek-sorular) |
+
+## Konu Kapsamı
+
+- Döngüler ve kontrol yapıları
+- Fonksiyonlar
+- Parametreler ve dönüş değerleri
+- Yerel ve global değişkenler
+- Özyinelemeli fonksiyonlar
+- Diziler
+- Karma programlama uygulamaları
+
+## Nasıl Kullanılır?
 
 1. İnteraktif çalışma ortamını açın.
-2. Listeden çalışmak istediğiniz C++ örneğini seçin.
-3. Kaynak kodunu inceleyin veya düzenleyin.
-4. Gerekliyse standart girdi alanını doldurun.
-5. Çalıştır butonuna basın.
-6. Programın çıktısını konsol üzerinden inceleyin.
+2. Çalışmak istediğiniz örneği seçin.
+3. Kodu inceleyin, değiştirin ve çalıştırın.
+4. Programın çıktısını konsol üzerinden değerlendirin.
 
-### Kaynak kodları
+## Proje Hakkında
 
-- [Ana Ders Örnekleri (`public/examples/ana-ders`)](public/examples/ana-ders) — 26 örnek (`01` – `23`)
-- [Ek Sorular (`public/examples/ek-sorular`)](public/examples/ek-sorular) — 9 örnek (`E01` – `E09`)
+Bu proje, uygulamalı programlama eğitimini daha erişilebilir hale getirmek amacıyla hazırlanmış bir dijital öğrenme ortamıdır.
 
-### Kurulum ve teknik belgeler
+**Teknolojiler:** C++, React, TypeScript, Vite, WebAssembly, GitHub Pages.
 
-- GitHub Pages kurulum ve yayınlama adımları: [`DEPLOYMENT.md`](DEPLOYMENT.md)
-- Teknik mimari ve derleyici değerlendirmesi: [`TECHNICAL.md`](TECHNICAL.md)
+---
+
+Uveys Telli | Programlama I Ders Asistanlığı
