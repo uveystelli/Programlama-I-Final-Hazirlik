@@ -1,14 +1,6 @@
 #include <iostream>
 using namespace std;
 
-int bonus(int n)
-{
-    if (n <= 1)
-    {
-        return 1;
-    }
-    return n + bonus(n - 1);
-}
 int macPuani(int a, int b)
 {
     if (a > b)
@@ -34,7 +26,6 @@ int main()
             }
             toplam = toplam + macPuani(guc[i], guc[j]);
         }
-        toplam = toplam + bonus(i + 1);
         if (toplam > enYuksek)
         {
             enYuksek = toplam;
